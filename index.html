@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Conocé la Asociación Vecinal por la Justicia Social de Pergamino, sus actividades comunitarias y la radio La Posta FM 101.7."
+    >
+    <title>Asociación Vecinal por la Justicia Social | Pergamino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam:wght@400;500;600;700&family=BenchNine:wght@400;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="header">
+      <div class="header__contenedor">
+        <a class="logo" href="#inicio" aria-label="Asociación Vecinal por la Justicia Social, inicio">
+          <img
+            class="logo__imagen"
+            src="assets/Logo_asociacion.png"
+            alt="Asociación Vecinal por la Justicia Social"
+            width="200"
+            height="100"
+          >
+        </a>
+
+        <button
+          class="header__menu-toggle"
+          type="button"
+          aria-controls="header-panel"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <svg class="header__menu-icono" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+          </svg>
+        </button>
+
+        <div class="header__panel" id="header-panel">
+          <nav class="nav" aria-label="Navegación principal">
+            <ul class="nav__lista">
+              <li class="nav__item"><a class="nav__enlace" href="#sobre-nosotros">Quiénes somos</a></li>
+              <li class="nav__item"><a class="nav__enlace" href="#actividades">Actividades</a></li>
+              <li class="nav__item"><a class="nav__enlace" href="#la-posta">La Posta FM</a></li>
+              <li class="nav__item"><a class="nav__enlace" href="#contacto">Contacto</a></li>
+            </ul>
+          </nav>
+
+          <form class="busqueda" role="search" action="#actividades" method="get">
+            <label class="busqueda__etiqueta" for="buscar">Buscar en el sitio</label>
+            <input class="busqueda__campo" id="buscar" name="q" type="search" placeholder="¿Qué buscás?">
+            <button class="busqueda__boton" type="submit" aria-label="Buscar">
+              <svg class="busqueda__icono" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="m15.5 15.5 4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <div class="hero__carrusel" aria-hidden="true"></div>
+        <div class="hero__fondo" aria-hidden="true">
+          <span class="hero__circulo hero__circulo--uno"></span>
+          <span class="hero__circulo hero__circulo--dos"></span>
+        </div>
+        <div class="hero__contenedor">
+          <p class="hero__eyebrow">Desde 2007, en comunidad</p>
+          <h1 class="hero__titulo" id="hero-titulo">Una comunidad más justa se construye en el barrio.</h1>
+          <p class="hero__descripcion">
+            Somos una asociación vecinal de Pergamino que impulsa la comunicación popular,
+            la cultura, el deporte y la participación comunitaria.
+          </p>
+          <div class="hero__acciones">
+            <a class="boton boton--primario" href="#actividades">Conocé nuestras actividades</a>
+          </div>
+          <p class="hero__radio">Sintonizá <strong>La Posta FM 101.7</strong></p>
+        </div>
+      </section>
+
+      <section class="radio" id="la-posta" aria-labelledby="radio-titulo">
+        <div class="radio__contenedor">
+          <div class="radio__sello" aria-hidden="true">
+            <span class="radio__frecuencia">FM</span>
+            <span class="radio__numero">101.7</span>
+          </div>
+          <div class="radio__contenido">
+            <p class="seccion__eyebrow seccion__eyebrow--claro">La voz del barrio</p>
+            <h2 class="radio__titulo" id="radio-titulo">La Posta, radio comunitaria</h2>
+            <p class="radio__texto">
+              Gestionamos La Posta FM 101.7, un proyecto de comunicación popular con contenidos
+              educativos, culturales y ambientales.
+            </p>
+          </div>
+          <a class="boton boton--claro" href="#contacto">Conocé más</a>
+        </div>
+      </section>
+
+      <section class="sobre-actividades" id="sobre-nosotros" aria-labelledby="sobre-titulo">
+        <div class="sobre-actividades__contenedor">
+          <article class="sobre__tarjeta sobre__tarjeta--principal">
+            <div class="sobre__contenido">
+              <p class="seccion__eyebrow">Actividades de Nuestra organización</p>
+              <h2 class="seccion__titulo" id="sobre-titulo">JORNADA RECREATIVA</h2>
+              <img
+                class="sobre__imagen"
+                src="assets/actividades/P2280115.JPG"
+                alt="Actividad comunitaria de la Asociación Vecinal por la Justicia Social"
+                loading="lazy"
+                decoding="async"
+              >
+              <p class="sobre__texto">
+                Jornada recreativa y artística de carnaval organizada por la asociación Vecinal por la Justicia Social, con el auspicio del Ministerio de Desarrollo Social de la Nación.
+En la Jornada se pinto el mural que identifica a la Radio que próximamente se instalara en la sede de la asociación. “ FM LA POSTA DE  PERGAMINO”  la primera radio comunitaria de la zona.
+
+También se expusieron artesanías y se presentaron cantantes locales.
+
+La jornada comenzó a las 9 de la mañana y se extendió durante todo el día con una radio abierta hasta las 18 horas cuando comenzaron a tocar los artistas locales.
+              </p>
+              <a class="enlace enlace--flecha" href="#actividades"><span class="enlace__texto">Mirá lo que hacemos</span><span class="enlace__flecha" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <div class="sobre__tarjetas">
+            <article class="sobre__tarjeta sobre__tarjeta--actividad">
+              <img
+                class="sobre__imagen"
+                src="assets/actividades/250820131760.JPG"
+                alt="Registro de una actividad comunitaria"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="sobre__contenido">
+                <h3 class="tarjeta__titulo">Día del Niño en Barrio Belgrano</h3>
+                <p class="tarjeta__texto">Los mas chiquitos del barrio disfrutaron de una tarde que aunque un poco fresca se desarrollo con juegos, regalos, chocolate y torta.</p>
+              </div>
+            </article>
+
+            <article class="sobre__tarjeta sobre__tarjeta--actividad">
+              <img
+                class="sobre__imagen"
+                src="assets/actividades/ministeriodesarrollo16-6-2985901491.JPG"
+                alt="Registro de una actividad comunitaria"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="sobre__contenido">
+                <h3 class="tarjeta__titulo">Realización de actividades en conjunto con el Ministerio de Desarrollo Social de la Nación</h3>
+                <p class="tarjeta__texto">El Centro de Atención Pergamino del Ministerio de Desarrollo Social de la Nación realizó un informe de gestión respecto de la intensa actividad desarrollada el año pasado.</p>
+              </div>
+            </article>
+
+            <article class="sobre__tarjeta sobre__tarjeta--actividad">
+              <img
+                class="sobre__imagen"
+                src="assets/actividades/DSC_3908.JPG"
+                alt="Registro de una actividad comunitaria"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="sobre__contenido">
+                <h3 class="tarjeta__titulo">UNNOBA</h3>
+                <p class="tarjeta__texto">Se presento en la UNNOBA el Libro Siempre Vivas</p>
+              </div>
+            </article>
+
+            <article class="sobre__tarjeta sobre__tarjeta--actividad">
+              <img
+                class="sobre__imagen"
+                src="assets/actividades/P2280077.JPG"
+                alt="Registro de una actividad comunitaria"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="sobre__contenido">
+                <h3 class="tarjeta__titulo">Participación comunitaria</h3>
+                <p class="tarjeta__texto">Los chicos del barrio participaron
+de la pintada del mural.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="sobre__continuacion">
+            <p class="sobre__texto">
+              A través de iniciativas barriales, buscamos aportar a una sociedad más justa,
+              fortalecer los vínculos comunitarios y abrir espacios para que más personas
+              participen.
+            </p>
+          </div>
+
+          <div class="actividades__columna" id="actividades" aria-labelledby="actividades-titulo">
+            <div class="actividades__encabezado">
+              <h2 class="seccion__titulo" id="actividades-titulo">Nosotros</h2>
+              <p class="actividades__introduccion">
+                Aprende más de nosotros a través de nuestras propuestas para participar, aprender y construir comunidad entre vecinas y vecinos.
+              </p>
+            </div>
+
+            <div class="actividades__grid">
+              <article class="tarjeta">
+                <div class="tarjeta__icono tarjeta__icono--azul" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M19 17a5 5 0 1 0 10 0 5 5 0 0 0-10 0Zm-9 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0Zm18 0a5 5 0 1 0 10 0 5 5 0 0 0-10 0ZM8 39c0-5 3-8 8-8s8 3 8 8m0 0c0-5 3-8 8-8s8 3 8 8M16 27c0-5 3-8 8-8s8 3 8 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+                  </svg>
+                </div>
+                <h3 class="tarjeta__titulo">Deporte y recreación</h3>
+                <p class="tarjeta__texto">Actividades para encontrarnos, movernos y disfrutar en comunidad.</p>
+                <a class="tarjeta__enlace" href="#contacto">Consultá cómo participar <span aria-hidden="true">→</span></a>
+              </article>
+
+              <article class="tarjeta">
+                <div class="tarjeta__icono tarjeta__icono--amarillo" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M8 20v8m6-12v16m20-16v16m6-12v8M14 24h20m-10-8v16m0-16 7-6m-7 6-7-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+                    <circle cx="24" cy="24" r="4" fill="currentColor"/>
+                  </svg>
+                </div>
+                <h3 class="tarjeta__titulo">Comunicación popular</h3>
+                <p class="tarjeta__texto">Radio, educación y voces locales desde La Posta FM 101.7.</p>
+                <a class="tarjeta__enlace" href="#la-posta">Conocé La Posta <span aria-hidden="true">→</span></a>
+              </article>
+
+              <article class="tarjeta">
+                <div class="tarjeta__icono tarjeta__icono--verde" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M24 39V20m0 8c-8 0-13-5-13-13 8 0 13 5 13 13Zm0-7c0-8 5-13 13-13 0 8-5 13-13 13Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+                    <path d="M15 39h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+                  </svg>
+                </div>
+                <h3 class="tarjeta__titulo">Cultura y ambiente</h3>
+                <p class="tarjeta__texto">Iniciativas culturales y ambientales para aprender y cuidar lo común.</p>
+                <a class="tarjeta__enlace" href="#contacto">Sumate a una propuesta <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer" id="contacto">
+      <div class="footer__contenedor">
+        <div class="footer__principal">
+          <a class="logo logo--footer" href="#inicio" aria-label="Asociación Vecinal por la Justicia Social, volver al inicio">
+            <img
+              class="logo__imagen"
+              src="assets/Logo_asociacion.png"
+              alt="Asociación Vecinal por la Justicia Social"
+            >
+          </a>
+          <p class="footer__descripcion">Un espacio abierto para participar y construir comunidad en Pergamino.</p>
+          <div class="footer__redes" role="group" aria-label="Redes sociales y correo electrónico">
+            <span class="footer__red-social" role="img" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#1877F2"/>
+                <text x="9" y="20" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">f</text>
+              </svg>
+            </span>
+            <span class="footer__red-social" role="img" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#E4405F" stroke-width="2"/>
+                <circle cx="12" cy="12" r="4" fill="none" stroke="#E4405F" stroke-width="2"/>
+                <circle cx="17.5" cy="6.8" r="1.2" fill="#E4405F"/>
+              </svg>
+            </span>
+            <span class="footer__red-social" role="img" aria-label="Gmail">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 6.5 12 13l9-6.5" fill="none" stroke="#EA4335" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+                <path d="M3 7v11" fill="none" stroke="#4285F4" stroke-linecap="round" stroke-width="3"/>
+                <path d="M21 7v11" fill="none" stroke="#34A853" stroke-linecap="round" stroke-width="3"/>
+                <path d="M3 18h18" fill="none" stroke="#FBBC04" stroke-linecap="round" stroke-width="3"/>
+              </svg>
+            </span>
+            <span class="footer__red-social" role="img" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF0033"/>
+                <path d="m10 9 5 3-5 3V9Z" fill="#fff"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="footer__columna">
+          <h2 class="footer__titulo">Explorá</h2>
+          <ul class="footer__lista">
+            <li><a class="footer__enlace" href="#sobre-nosotros">Quiénes somos</a></li>
+            <li><a class="footer__enlace" href="#actividades">Actividades</a></li>
+            <li><a class="footer__enlace" href="#la-posta">La Posta FM 101.7</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__columna">
+          <h2 class="footer__titulo">Contacto</h2>
+          <p class="footer__contacto">Pergamino, Provincia de Buenos Aires</p>
+          <p class="footer__contacto">¿Querés participar? Acercate a nuestras actividades y conocenos.</p>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="footer__copyright">© 2026 Asociación Vecinal por la Justicia Social. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
